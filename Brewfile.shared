@@ -42,7 +42,8 @@ brew "jq"                      # JSON processor
 brew "lazygit"                 # Terminal UI for git
 brew "neovim"                  # Neovim (LazyVim is the terminal IDE)
 brew "tree-sitter"              # Tree-sitter CLI (LazyVim / nvim treesitter)
-brew "memo"                    # CLI memo/note tool
+tap "antoniorodr/memo"
+brew "antoniorodr/memo/memo", trusted: true  # Apple Notes CLI (not in homebrew/core)
 brew "mise"                    # Runtime version manager (node, python, bun)
 brew "node"                    # Node.js
 brew "openai-whisper"          # OpenAI Whisper speech recognition
