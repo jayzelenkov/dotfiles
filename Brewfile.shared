@@ -75,8 +75,7 @@ brew "tesseract"               # OCR engine
 tap "ampcode/tap"
 cask "ampcode/tap/amp@beta", trusted: true  # Amp desktop app (beta)
 
-tap "updatest/tap", "https://github.com/updatest/tap.git"
-cask "updatest/tap/updatest"   # Updatest — menu bar app updater
+cask "updatest"   # Updatest — menu bar app updater
 
 # AI & productivity
 cask "chatgpt"                 # ChatGPT desktop app
